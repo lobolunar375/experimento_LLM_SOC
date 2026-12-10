@@ -1,0 +1,46 @@
+# Configuración única del experimento. Todos los scripts leen este archivo;
+# cambiar un valor aquí cambia el experimento completo de forma reproducible.
+
+semilla: 42
+
+datos:
+  dir_raw: data/raw                 # aquí se descomprime el zip de Kaggle
+  archivo_train: GUIDE_Train.csv    # población del estudio
+  archivo_test: GUIDE_Test.csv      # se reserva para una validación posterior con datos no usados
+  kaggle_dataset: Microsoft/microsoft-security-incident-prediction
+
+limpieza:
+  max_alertas_incidente: 50         # incidentes con más alertas distintas se excluyen (el expediente detalla solo 25)
+  min_alertas_incidente: 1
+
+muestra:
+  frac_org_desarrollo: 0.20         # 20 % de las organizaciones van a desarrollo y 80 % a evaluación
+  n_desarrollo: 75                  # incidentes para ajustar prompts (20 % de 375)
+  n_evaluacion: 300                 # incidentes para la medición final (80 % de 375)
+  n_c0: 40                          # submuestra aleatoria del conjunto de evaluación para el triaje manual
+  n_auditoria: 60                   # incidentes de evaluación auditados (criterio 4 de trazabilidad)
+
+expediente:
+  max_alertas: 25                   # alertas que se muestran en detalle; el resto se resume en conteos
+  max_evidencias_por_alerta: 6
+  max_tokens_estimados: 4000        # presupuesto aproximado de entrada (≈ 4 caracteres por token)
+
+llm:
+  backend: openai
+  url: https://api.openai.com
+  modelo: gpt-4.1                   # modelo de alta capacidad para maxima exactitud diagnostica SOC
+  api_key: REEMPLAZAR_CON_TU_OPENAI_API_KEY  # No subir claves reales a GitHub
+  temperatura: 0.2
+  top_p: 1.0
+  max_tokens_salida: 600
+  semillas: [1]                     # 1 semilla: ~$4.19 USD con gpt-4.1 (dentro del presupuesto de $6)
+  reintentos_esquema: 3
+  umbral_escalamiento: 0.60
+  timeout_s: 300
+
+estadistica:
+  alfa: 0.05
+  bootstrap_b: 2000
+  delta_mcnemar: 0.10               # diferencia mínima relevante en exactitud
+  psi_mcnemar: 0.25                 # proporción esperada de pares discordantes
+  potencia: 0.80

@@ -1,0 +1,2 @@
+decision,clase,justificacion,evidencias,crit4_A,crit4_B,crit4_consenso
+DEC-004,FP,"Clase FP (falso positivo): La alerta reportada fue provocada por una regla de detección de alta sensibilidad ante eventos benignos verificados en las evidencias (T1078, A1-E4), sin impacto adverso demostrado.","T1078, A1-E4",0,1,1

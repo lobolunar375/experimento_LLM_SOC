@@ -1,0 +1,10 @@
+# Datos crudos e intermedios: se descargan de Kaggle (licencia CDLA-Permissive-2.0) y se regeneran con los scripts
+data/raw/
+data/interim/
+# Entornos y cachés
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Pruebas del código con el backend simulado (no son resultados)
+tests/salida_simulada/

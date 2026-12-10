@@ -1,0 +1,3 @@
+condicion,SV_%,EV_%,AC_%,TR_s,RI,TH_inc_h,TK,llamadas,no_procesados_%,escalados_%,correcciones_%,AUC_prioridad_TP
+C1,100.0,100.0,100.0,2.35,0.0,1530.7,1438.0,1.0,0.0,9.0,0.0,0.541
+C2,99.89,100.0,100.0,6.91,0.003,522.7,4179.0,3.02,0.33,7.67,2.33,

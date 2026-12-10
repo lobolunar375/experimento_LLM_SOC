@@ -1,0 +1,111 @@
+{
+  "HE1": {
+    "b": 56,
+    "c": 18,
+    "estadistico": 19.513513513513512,
+    "p": 9.98905158689702e-06,
+    "metodo": "asintótico sin corrección",
+    "razon_bc": 3.111,
+    "exactitud_C1": 0.4567,
+    "exactitud_C2": 0.5833,
+    "f1_C1": 0.3725,
+    "f1_C2": 0.4821,
+    "IC95_dif_exactitud": [
+      0.0733,
+      0.1833
+    ],
+    "IC95_dif_f1": [
+      0.0578,
+      0.1667
+    ],
+    "p_holm": 2e-05
+  },
+  "HE2": {
+    "n": 40,
+    "W": 0.0,
+    "p": 1.8189894035458565e-12,
+    "r_rb": -1.0,
+    "mediana_dif_s": -571.2911527500139,
+    "mediana_C0_min": 9.637,
+    "mediana_C2_min": 0.113,
+    "p_holm": 0.0
+  },
+  "HE2_secundaria_C2_vs_C1": {
+    "n": 299,
+    "W": 1.0,
+    "p": 8.955822916652333e-51,
+    "r_rb": 1.0,
+    "mediana_dif_s": 4.430228799988981
+  },
+  "HE3": {
+    "b": 0,
+    "c": 3,
+    "estadistico": null,
+    "p": 0.12500000000000003,
+    "metodo": "mid-p",
+    "razon_bc": 0.0,
+    "TD_C1": 1.0,
+    "TD_C2": 0.99,
+    "IC95_dif_TD": [
+      -0.0233,
+      0.0
+    ],
+    "p_holm": 0.125
+  },
+  "HE3_secundaria_auditoria": {
+    "b": 6,
+    "c": 2,
+    "estadistico": null,
+    "p": 0.17968749999999994,
+    "metodo": "mid-p",
+    "razon_bc": 3.0
+  },
+  "decisiones": {
+    "HE1": true,
+    "HE2": true,
+    "HE3": false,
+    "HG": "se acepta parcialmente"
+  },
+  "sensibilidad": [
+    {
+      "analisis": "H.E.1, corrida 1",
+      "b": 56,
+      "c": 18,
+      "p": 9.98905158689702e-06
+    },
+    {
+      "analisis": "H.E.3, corrida 1",
+      "b": 0,
+      "c": 3,
+      "p": 0.12500000000000003
+    },
+    {
+      "analisis": "sin incidentes escalados",
+      "b": 41,
+      "c": 16,
+      "p": 0.0009285334224661557
+    },
+    {
+      "analisis": "IC95 dif. exactitud, bootstrap por organización",
+      "ic": [
+        0.045,
+        0.2181
+      ]
+    },
+    {
+      "analisis": "IC95 dif. TD, bootstrap por organización",
+      "ic": [
+        -0.022,
+        0.0
+      ]
+    },
+    {
+      "analisis": "H.E.3 con C2 antes de la corrección de trazabilidad",
+      "b": 0,
+      "c": 8,
+      "p": 0.003906249999999993
+    }
+  ],
+  "kappa_analistas": 0.275,
+  "kappa_revisores": 0.9642857142857143
+}
